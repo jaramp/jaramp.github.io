@@ -19,10 +19,9 @@
       ]
     },
     {
-      "code": "DIABLO",
+      "code": "HARTSHORNE",
       "rewards": [
-        "Tristram Ruins Banner",
-        "Horadric Cube Badge"
+        "Bunny Ride Charm"
       ]
     },
     {
@@ -633,6 +632,13 @@
       "code": "DECIPHERSTRIKE",
       "rewards": [
         "150,000 Bloodpoints"
+      ]
+    },
+    {
+      "code": "DIABLO",
+      "rewards": [
+        "Tristram Ruins Banner",
+        "Horadric Cube Badge"
       ]
     },
     {
