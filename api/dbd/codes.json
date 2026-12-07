@@ -25,12 +25,6 @@
       ]
     },
     {
-      "code": "NOTTODAY",
-      "rewards": [
-        "Spiked Bat Charm"
-      ]
-    },
-    {
       "code": "ROADTRIP",
       "rewards": [
         "Dark Bomber Cosmetic",
@@ -1277,6 +1271,12 @@
       "code": "NOTATRICK",
       "rewards": [
         "100,000 Bloodpoints Offer"
+      ]
+    },
+    {
+      "code": "NOTTODAY",
+      "rewards": [
+        "Spiked Bat Charm"
       ]
     },
     {
